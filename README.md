@@ -1,4 +1,4 @@
-# 🌿 CottonAI
+#  CottonAI
 ## AI-Powered Cotton Crop Monitoring & Health Prediction Platform
 
 <p align="center">
@@ -9,25 +9,25 @@
 
 ---
 
-# 📖 Overview
+#  Overview
 
 CottonAI is an AI-powered crop monitoring platform developed to assist in analyzing cotton plant health using Computer Vision and Deep Learning.
 
 The application combines multiple independently trained AI models into a single interactive dashboard capable of:
 
-- 🌱 Cotton Plant Health Analysis
-- 🦠 Leaf Disease Classification
-- 🐛 Pest Detection
-- 🎯 Cotton Boll Detection
-- 🧩 Image Segmentation
-- 📊 Health Score Calculation
-- 📈 Crop Health Dashboard
-- 🌾 Yield Estimation
-- 💡 AI-Based Recommendations
+-  Cotton Plant Health Analysis
+-  Leaf Disease Classification
+-  Pest Detection
+-  Cotton Boll Detection
+-  Image Segmentation
+-  Health Score Calculation
+-  Crop Health Dashboard
+-  Yield Estimation
+-  AI-Based Recommendations
 
 ---
 
-# ✨ Features
+#  Features
 
 - Upload cotton plant and branch images
 - Automatic AI-based crop analysis
@@ -43,7 +43,7 @@ The application combines multiple independently trained AI models into a single 
 
 ---
 
-# 🏗️ System Architecture
+#  System Architecture
 
 ```text
                 User Uploads Images
@@ -68,7 +68,7 @@ The application combines multiple independently trained AI models into a single 
 
 ---
 
-# 🤖 AI Pipeline
+#  AI Pipeline
 
 ```text
 Image Upload
@@ -97,7 +97,7 @@ Recommendations & Report
 
 ---
 
-# 🧠 Deep Learning Models
+#  Deep Learning Models
 
 | Model | Purpose |
 |--------|----------|
@@ -108,7 +108,7 @@ Recommendations & Report
 
 ---
 
-# 💻 Tech Stack
+#  Tech Stack
 
 | Category | Technology |
 |-----------|------------|
@@ -124,7 +124,7 @@ Recommendations & Report
 
 ---
 
-# 📁 Project Structure
+#  Project Structure
 
 ```text
 Cotton-Health-Monitoring/
@@ -156,7 +156,7 @@ Cotton-Health-Monitoring/
 
 ---
 
-# 🚀 Installation
+#  Installation
 
 ## Clone Repository
 
@@ -194,7 +194,7 @@ python main.py
 
 ---
 
-# 📊 Workflow
+#  Workflow
 
 1. Launch the backend server.
 2. Start the React frontend.
@@ -204,7 +204,7 @@ python main.py
 
 ---
 
-# 📈 Output
+#  Output
 
 The system provides:
 
@@ -219,7 +219,7 @@ The system provides:
 
 ---
 
-# 📚 Model Development
+#  Model Development
 
 The Deep Learning models used in this web application were **trained, evaluated, and analyzed** in a separate repository.
 
@@ -255,7 +255,7 @@ This repository focuses only on deploying those trained models within an interac
 
 ---
 
-# 📷 Screenshots
+#  Screenshots
 
 > Add screenshots of the following pages:
 
@@ -280,15 +280,16 @@ Example:
 
 ---
 
-# 📄 License
+#  License
 
 This project is intended for **educational and research purposes**.
 
 ---
 
-# 👨‍💻 Author
+#  Author
 
 **Ryan Attri**
+**Shehbaaz**
 
 B.Tech Computer Science Engineering
 
@@ -299,7 +300,7 @@ https://github.com/ryankaram12-create
 
 ---
 
-## ⭐ Support
+##  Support
 
 If you found this project useful, please consider **starring ⭐ the repository**.
 
